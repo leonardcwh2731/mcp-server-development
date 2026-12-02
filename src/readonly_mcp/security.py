@@ -49,8 +49,9 @@ def allowed_emails_from_env(name: str = "MCP_ALLOWED_EMAILS") -> FrozenSet[str]:
 class ActivityLog:
     """One activity row per tool call: who, which tool, arguments, ok, rows, duration.
 
-    Production writes these into the same activity feed the operator reads for every other
-    job, and marks mailbox reads so a read of a client's inbox is visible to them.
+    Production writes who called which tool into the same activity feed the operator reads
+    for every other job, and adds a row for each mailbox read so it is visible. This repo
+    also keeps the scrubbed arguments, the outcome and the row count.
     """
 
     def __init__(self, path: str = ":memory:") -> None:
