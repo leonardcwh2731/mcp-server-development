@@ -1,0 +1,50 @@
+{
+  "acmestudio.example.com": {
+    "name": "Acme Studio",
+    "domain": "acmestudio.example.com",
+    "industry": "Media",
+    "employees": 20
+  },
+  "northwindmedia.example.com": {
+    "name": "Northwind Media",
+    "domain": "northwindmedia.example.com",
+    "industry": "Media",
+    "employees": 35
+  },
+  "globexcreative.example.com": {
+    "name": "Globex Creative",
+    "domain": "globexcreative.example.com",
+    "industry": "Consumer goods",
+    "employees": 50
+  },
+  "initechlabs.example.com": {
+    "name": "Initech Labs",
+    "domain": "initechlabs.example.com",
+    "industry": "Retail",
+    "employees": 65
+  },
+  "umbrellabrands.example.com": {
+    "name": "Umbrella Brands",
+    "domain": "umbrellabrands.example.com",
+    "industry": "Outdoor gear",
+    "employees": 80
+  },
+  "hooliretail.example.com": {
+    "name": "Hooli Retail",
+    "domain": "hooliretail.example.com",
+    "industry": "Design",
+    "employees": 95
+  },
+  "vandelaygoods.example.com": {
+    "name": "Vandelay Goods",
+    "domain": "vandelaygoods.example.com",
+    "industry": "Retail",
+    "employees": 110
+  },
+  "starkoutdoor.example.com": {
+    "name": "Stark Outdoor",
+    "domain": "starkoutdoor.example.com",
+    "industry": "Design",
+    "employees": 125
+  }
+}

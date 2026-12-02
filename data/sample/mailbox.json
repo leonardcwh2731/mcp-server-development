@@ -1,0 +1,282 @@
+{
+  "client-1": [
+    {
+      "date": "2026-11-02T15:00:00",
+      "from": "dakota.duncan@globexcreative.example.com",
+      "to": [
+        "founder@demoagencya.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Dakota",
+      "snippet": "Good to hear from you. Globex Creative is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-05T17:00:00",
+      "from": "amy.brown@northwindmedia.example.com",
+      "to": [
+        "founder@demoagencya.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Amy",
+      "snippet": "Good to hear from you. Northwind Media is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-08T11:00:00",
+      "from": "tyler.schmidt@initechlabs.example.com",
+      "to": [
+        "founder@demoagencya.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Tyler",
+      "snippet": "Good to hear from you. Initech Labs is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-11T17:00:00",
+      "from": "brenda.chavez@initechlabs.example.com",
+      "to": [
+        "founder@demoagencya.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Brenda",
+      "snippet": "Good to hear from you. Initech Labs is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-14T11:00:00",
+      "from": "holly.sanchez@northwindmedia.example.com",
+      "to": [
+        "founder@demoagencya.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Holly",
+      "snippet": "Good to hear from you. Northwind Media is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-17T17:00:00",
+      "from": "troy.cooper@acmestudio.example.com",
+      "to": [
+        "founder@demoagencya.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Troy",
+      "snippet": "Good to hear from you. Acme Studio is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-02T09:00:00",
+      "from": "founder@demoagencya.example.com",
+      "to": [
+        "dakota.duncan@globexcreative.example.com"
+      ],
+      "cc": [],
+      "subject": "Draft: catching up",
+      "snippet": "Not sent yet.",
+      "labels": [
+        "DRAFT"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-03T09:00:00",
+      "from": "events@northwindmedia.example.com",
+      "to": [
+        "guest0@guests.example.com",
+        "guest1@guests.example.com",
+        "guest2@guests.example.com",
+        "guest3@guests.example.com",
+        "guest4@guests.example.com",
+        "guest5@guests.example.com",
+        "guest6@guests.example.com",
+        "guest7@guests.example.com",
+        "guest8@guests.example.com",
+        "guest9@guests.example.com",
+        "guest10@guests.example.com",
+        "guest11@guests.example.com",
+        "guest12@guests.example.com",
+        "guest13@guests.example.com",
+        "guest14@guests.example.com",
+        "guest15@guests.example.com",
+        "guest16@guests.example.com",
+        "guest17@guests.example.com",
+        "guest18@guests.example.com",
+        "guest19@guests.example.com",
+        "guest20@guests.example.com",
+        "guest21@guests.example.com",
+        "guest22@guests.example.com",
+        "guest23@guests.example.com",
+        "guest24@guests.example.com"
+      ],
+      "cc": [],
+      "subject": "Invite: Northwind Media showcase",
+      "snippet": "Join us for the showcase evening.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {
+        "List-Unsubscribe": "<mailto:unsub@example.com>"
+      }
+    }
+  ],
+  "client-3": [
+    {
+      "date": "2026-11-02T17:00:00",
+      "from": "timothy.white@hooliretail.example.com",
+      "to": [
+        "founder@demoagencyc.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Timothy",
+      "snippet": "Good to hear from you. Hooli Retail is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-05T09:00:00",
+      "from": "christopher.shah@hooliretail.example.com",
+      "to": [
+        "founder@demoagencyc.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Christopher",
+      "snippet": "Good to hear from you. Hooli Retail is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-08T16:00:00",
+      "from": "richard.arroyo@initechlabs.example.com",
+      "to": [
+        "founder@demoagencyc.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Richard",
+      "snippet": "Good to hear from you. Initech Labs is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-11T11:00:00",
+      "from": "victoria.johnson@initechlabs.example.com",
+      "to": [
+        "founder@demoagencyc.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Victoria",
+      "snippet": "Good to hear from you. Initech Labs is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-14T09:00:00",
+      "from": "lindsay.thomas@acmestudio.example.com",
+      "to": [
+        "founder@demoagencyc.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Lindsay",
+      "snippet": "Good to hear from you. Acme Studio is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-17T11:00:00",
+      "from": "diane.bell@initechlabs.example.com",
+      "to": [
+        "founder@demoagencyc.example.com"
+      ],
+      "cc": [],
+      "subject": "Re: catching up, Diane",
+      "snippet": "Good to hear from you. Initech Labs is busy this quarter, let's talk in January.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-02T09:00:00",
+      "from": "founder@demoagencyc.example.com",
+      "to": [
+        "timothy.white@hooliretail.example.com"
+      ],
+      "cc": [],
+      "subject": "Draft: catching up",
+      "snippet": "Not sent yet.",
+      "labels": [
+        "DRAFT"
+      ],
+      "headers": {}
+    },
+    {
+      "date": "2026-11-03T09:00:00",
+      "from": "events@hooliretail.example.com",
+      "to": [
+        "guest0@guests.example.com",
+        "guest1@guests.example.com",
+        "guest2@guests.example.com",
+        "guest3@guests.example.com",
+        "guest4@guests.example.com",
+        "guest5@guests.example.com",
+        "guest6@guests.example.com",
+        "guest7@guests.example.com",
+        "guest8@guests.example.com",
+        "guest9@guests.example.com",
+        "guest10@guests.example.com",
+        "guest11@guests.example.com",
+        "guest12@guests.example.com",
+        "guest13@guests.example.com",
+        "guest14@guests.example.com",
+        "guest15@guests.example.com",
+        "guest16@guests.example.com",
+        "guest17@guests.example.com",
+        "guest18@guests.example.com",
+        "guest19@guests.example.com",
+        "guest20@guests.example.com",
+        "guest21@guests.example.com",
+        "guest22@guests.example.com",
+        "guest23@guests.example.com",
+        "guest24@guests.example.com"
+      ],
+      "cc": [],
+      "subject": "Invite: Hooli Retail showcase",
+      "snippet": "Join us for the showcase evening.",
+      "labels": [
+        "INBOX"
+      ],
+      "headers": {
+        "List-Unsubscribe": "<mailto:unsub@example.com>"
+      }
+    }
+  ]
+}
