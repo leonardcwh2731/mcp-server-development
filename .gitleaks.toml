@@ -1,0 +1,4 @@
+title = "mcp-server-development gitleaks config"
+
+[extend]
+useDefault = true
